@@ -2,10 +2,13 @@
 __pycache__/
 .ipynb_checkpoints/
 
+AGENTS.md
+COMECE_AQUI.md
+knowledge/
+
 data/processed/
 reports/figures/
 
 *.pyc
 *.pyo
 *.pyd
-
