@@ -42,7 +42,9 @@ Identificar comportamentos associados ao churn, comparando clientes que cancelar
 
 ## Dataset
 
-O dataset usado neste projeto é sintético, criado para prática controlada de análise de dados.
+O dataset usado neste projeto é sintético e foi criado exclusivamente para fins educacionais e de portfólio.
+
+Os dados são fictícios, não representam clientes reais e não foram extraídos de nenhuma fintech, banco ou empresa. O objetivo é simular um cenário de negócio inspirado em problemas reais do mercado financeiro brasileiro, permitindo praticar análise de dados de forma segura, controlada e reproduzível.
 
 Arquivo:
 
@@ -76,7 +78,6 @@ data/
 notebooks/
 reports/
   figures/
-knowledge/
 scripts/
 README.md
 requirements.txt
